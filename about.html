@@ -3,82 +3,82 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kylar Sorensen's Portfolio - Home</title>
+    <link rel="shortcut icon" href="images/favicon.ico" />
+    <title>Kylar Sorensen's Portfolio - About</title>
     <meta
       name="description"
-      content="This is the homepage of a website designed to display Kylar Sorensen's portfolio and highlight his skills and projects he has worked on."
+      content="Meet Kylar Sorensen, a data engineer at Comprehensive Healthcare whose work spans data engineering, analytics, and software development."
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header>
       <div class="site-name-div">
         <a href="./index.html" class="site-name">Kylar Sorensen's Portfolio</a>
       </div>
-      <button id="hamBtn" type="button">
-        <span>&#9776;</span>
-        <span>X</span>
+      <button
+        id="hamBtn"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span aria-hidden="true">&#9776;</span>
+        <span aria-hidden="true">X</span>
       </button>
-      <nav>
+      <nav aria-label="Main navigation">
         <ul id="primaryNav">
           <li><a id="homepage" href="index.html">Home</a></li>
           <li><a id="projects" href="projects.html">Projects</a></li>
-          <li>
-            <a id="work-experience" href="work-experience.html"
-              >Work Experience</a
-            >
-          </li>
+          <li><a id="work-experience" href="work-experience.html">Work Experience</a></li>
           <li><a id="education" href="education.html">Education</a></li>
           <li><a id="resume" href="resume.html">Resume</a></li>
-          <li><a id="about" href="about.html">About</a></li>
+          <li><a class="selected" aria-current="page" id="about" href="about.html">About</a></li>
         </ul>
       </nav>
     </header>
-    <main>
+    <main id="main-content">
       <h1>About Me</h1>
       <h2>Me in 30 Seconds</h2>
       <p>
-        I am a Data Center Technician at Amazon Web Services, specializing in
-        server maintenance, hardware diagnostics, and system upgrades to ensure
-        high-performance data center operations. Beyond my core
-        responsibilities, I am passionate about automation, scripting, and
-        data-driven problem-solving. I actively develop internal tools and
-        scripts to streamline processes, optimize workflows, and improve
-        operational efficiency.
+        I'm Kylar Sorensen, a Data Engineer at Comprehensive Healthcare. My work
+        brings together data engineering, analytics, and software development:
+        moving and validating data, building reports and dashboards, and creating
+        tools that make everyday work easier. I hold a master's degree in Data
+        Science from Eastern University and a bachelor's degree in Applied
+        Technology from Brigham Young University–Idaho.
       </p>
       <p>
-        With a background in Applied Technology from Brigham Young University -
-        Idaho, I have experience in data science, machine learning, and database
-        management. I am always looking for opportunities to enhance efficiency
-        through technology and innovation.
+        I joined Comprehensive Healthcare as a Data Quality Analyst in May 2025
+        and moved into data engineering in May 2026. My experience includes Python
+        data preservation and reconciliation, SQL and Power BI reporting,
+        Snowflake platform development, and healthcare forms built with
+        JavaScript and SQL. Before that, I worked in data center operations at
+        Amazon Web Services, where I also developed automation and reporting
+        tools.
+      </p>
+      <h2>How I Work</h2>
+      <p>
+        I like understanding the whole path from a real-world workflow to the
+        data it creates and the decisions it supports. When a report doesn't
+        match expectations, I enjoy tracing the discrepancy through source
+        records, business rules, and application behavior. When a task keeps
+        repeating, I look for a way to simplify it with code. I also document
+        assumptions, validation steps, and known limitations so other people can
+        understand and maintain what I build.
       </p>
       <h2>My Interests</h2>
       <p>
-        In my free time, I find joy in a variety of activities that help me
-        maintain a well-rounded life. One of my greatest pleasures is spending
-        quality time with my wife. We often dedicate our weekends to visiting
-        our families and nurturing those important relationships.
+        Outside work, I enjoy spending time with my wife and our families,
+        reading, and playing video games. I also build personal software projects
+        and game mods, which give me room to experiment with application design,
+        integrations, and new programming tools.
       </p>
       <p>
-        I have a passion for learning and expanding my horizons. Reading and
-        playing video games are two ways I indulge in personal growth and enjoy
-        immersive storytelling. Additionally, my wife and I love outdoor
-        activities such as hiking, camping, and exploring nature, as they
-        provide us with a refreshing escape and an opportunity to stay active.
-      </p>
-      <p>
-        Traveling is another interest that deeply enriches my life. Exploring
-        different places and learning about diverse peoples and cultures
-        fascinates me. It broadens my perspective and allows me to appreciate
-        the beauty of our world.
-      </p>
-      <p>
-        Professionally, I find great satisfaction in working with databases, web
-        design, and data analysis. I am always eager to deepen my knowledge and
-        skills in these areas. Recently, I have embarked on an exciting journey
-        with my brother, collaborating on building an iPhone app using Swift.
-        Exploring new programming languages and tackling innovative projects
-        invigorate my passion for technology and continuous learning.
+        My wife and I enjoy hiking, camping, and exploring new places. Travel
+        gives us a chance to spend time together and learn about other people
+        and cultures.
       </p>
 
       <h2 id="contact-info">Contact Info</h2>
@@ -94,19 +94,24 @@
       <ul>
         <li>
           <a href="https://www.linkedin.com/in/kylar-sorensen/" target="_blank"
-            >LinkedIn</a
+             rel="noopener noreferrer">LinkedIn</a
+          >
+        </li>
+        <li>
+          <a href="https://github.com/apache-pine" target="_blank"
+             rel="noopener noreferrer">GitHub</a
           >
         </li>
         <li>
           <a href="https://www.facebook.com/kylar.sorensen" target="_blank"
-            >Facebook</a
+             rel="noopener noreferrer">Facebook</a
           >
         </li>
       </ul>
     </main>
     <footer>
       <div>
-        &copy; 2025 by Kylar Sorensen -
+        &copy; 2025–2026 by Kylar Sorensen -
         <a href="about.html#contact-info">Contact Info</a>
       </div>
     </footer>

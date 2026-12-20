@@ -30,6 +30,26 @@ main {
     max-width: 780px;
     margin: 1rem auto;
     line-height: 1.5;
+    padding: 0 .75rem;
+}
+
+.skip-link {
+    position: absolute;
+    top: -5rem;
+    left: 1rem;
+    z-index: 1000;
+    padding: .75rem 1rem;
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+header a:focus-visible, header button:focus-visible, footer a:focus-visible {
+    outline: 3px solid var(--accent-color3);
+    outline-offset: 3px;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -136,19 +156,23 @@ nav ul li a:hover {
 }
 
 .headshot {
-    margin: 0 auto;
-    width: 200px;
+    margin: 0;
+    width: 100%;
+    max-width: 240px;
 }
 
 .headshot img {
+    display: block;
+    box-sizing: border-box;
     width: 100%;
-    object-fit: cover;
-    overflow: hidden;
-    padding: .05rem;
-    border: 2px solid black;
+    height: auto;
+    border: 2px solid var(--primary-color);
+    border-radius: .5rem;
 }
 
 iframe {
+    display: block;
+    box-sizing: border-box;
     margin: 0 auto;
     width: 100%;
     height: 800px;
@@ -179,10 +203,25 @@ td {
     padding: .1rem .2rem;
 }
 
+.table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.table-scroll table {
+    width: 100%;
+    min-width: 600px;
+}
+
+.table-scroll:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
 .work-div {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: 2rem 2rem auto;
+    grid-template-rows: minmax(2rem, auto) minmax(2rem, auto) auto;
     border: 3px solid #11324b;
     padding: .5rem;
 }
@@ -197,20 +236,63 @@ td {
     align-self: center;
 }
 
+.work-div + .work-div {
+    margin-top: 1rem;
+}
+
+.job-title {
+    font-size: 1.2rem;
+    margin: .5rem 0;
+}
+
+.earlier-experience {
+    margin-top: 2rem;
+}
+
 .job-description {
     grid-column: span 2;
 }
 
-.job-leave-reason {
-    grid-column: span 2;
-    border-top: 2px solid black;
-    align-self: center;
-    padding-top: .5rem;
+ul.job-description {
+    padding-left: 1.5rem;
+}
+
+.job-description li + li {
+    margin-top: .5rem;
+}
+
+@media (max-width: 639px) {
+    .work-div {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .work-div > * {
+        min-width: 0;
+    }
+
+    .job-period, .job-location {
+        justify-self: start;
+        margin: .25rem 0;
+    }
+
+    .job-company {
+        margin: .25rem 0;
+    }
+
+    .job-description {
+        grid-column: 1;
+    }
 }
 
 .project-div {
     border: 3px solid #11324b;
     padding: 0 1rem;
+}
+
+.project-div h2 {
+    margin-top: 1rem;
+    font-size: 1.2rem;
 }
 
 .selected {
@@ -220,21 +302,101 @@ td {
 }
 
 .home-starter-div {
-    line-height: .75;
+    display: grid;
+    gap: 1.5rem;
+    align-items: center;
+    line-height: 1.5;
+}
+
+.home-page {
+    padding: 0 .75rem;
+}
+
+.home-page section {
+    min-width: 0;
+}
+
+.home-eyebrow {
+    color: var(--secondary-color);
+    font-size: .85rem;
+}
+
+.home-role {
+    font-weight: bold;
+}
+
+.home-actions, .home-contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    padding: 0;
+    list-style: none;
+}
+
+.home-actions a {
+    display: inline-block;
+    padding: .55rem .85rem;
+    border: 2px solid var(--primary-color);
+    border-radius: .35rem;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+}
+
+.home-actions a:hover {
+    background-color: var(--secondary-color);
+}
+
+.home-page a:focus-visible {
+    outline: 3px solid var(--secondary-color);
+    outline-offset: 3px;
+}
+
+.home-section {
+    margin-top: 2.25rem;
+}
+
+.home-focus-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.home-focus-card {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid var(--accent-color1);
+    border-top: 4px solid var(--primary-color);
+    border-radius: .35rem;
+}
+
+.home-focus-card p {
+    margin-bottom: 0;
+}
+
+.home-skills {
+    padding-left: 1.25rem;
+}
+
+.home-skills li + li {
+    margin-top: .75rem;
+}
+
+.home-contact-links {
+    gap: .5rem 1.25rem;
+}
+
+.home-contact-links a {
+    overflow-wrap: anywhere;
 }
 
 /* Extra Device Size */
 @media (min-width: 640px) {
     .home-starter-div {
-        line-height: 1;
-        font-size: 16px;
-        display: grid;
-        grid-template-columns: 1fr 2fr;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
     }
 
     .headshot {
-        justify-self: start;
-        margin: 0;
+        justify-self: end;
     }
 }
 
@@ -257,8 +419,8 @@ td {
         flex: 1 1 auto;
     }
 
-    .headshot {
-        width: 400px;
+    .home-focus-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     table {
@@ -280,15 +442,4 @@ td {
         font-size: 18px;
     }
 
-    .home-starter-div {
-        line-height: 1;
-        font-size: 16px;
-        display: grid;
-        grid-template-columns: 1fr 2fr;
-    }
-
-    .headshot {
-        justify-self: start;
-        margin: 0;
-    }
 }

@@ -1,11 +1,21 @@
-# Overview
+# Kylar Sorensen's Portfolio
 
-This is a website created to act as my professional portfolio. It is a full website with pages for projects, work experience, education, resume, and an about me page. The projects page contains links and videos demonstrations of many of my projects that highlight my skills and knowledge with various technologies. The work experience page contains a detailed and complete history of the various jobs I have had. The education page contains a detailed and complete history of my education as well as the specific skills I have acquired, through projects, work experience, and my education. The resume page contains a window to view a PDF version of my current resume, as well as a button to download it. Finally, the about me page contains a brief description of myself, my interests, and my hobbies.
+A static professional portfolio covering data engineering, analytics, software development, and IT experience. Built with HTML, CSS, and JavaScript and hosted on GitHub Pages.
 
-[My Portfolio](https://apache-pine.github.io/Portfolio/)
+[View the portfolio](https://apache-pine.github.io/Portfolio/)
 
-# Contact Info
+- **Home:** Current role, areas of work, skills, and contact links.
+- **Work Experience:** Professional roles and selected contributions.
+- **Projects:** Personal and academic projects with source code and demonstrations.
+- **Education:** Degrees, credentials, and verification links.
+- **Resume:** PDF preview and download.
+- **About:** Background, working approach, and interests.
 
-<strong>Email: </strong>[kylar.sorensen@gmail.com](mailto:kylar.sorensen@gmail.com)
-<br />
-<strong>Phone: </strong>[(541) 561-7270](tel:+15415617270)
+To preview locally, open `index.html` in a browser or serve this directory with a static web server.
+
+## Contact
+
+- [kylar.sorensen@gmail.com](mailto:kylar.sorensen@gmail.com)
+- [(541) 561-7270](tel:+15415617270)
+- [LinkedIn](https://www.linkedin.com/in/kylar-sorensen/)
+- [GitHub](https://github.com/apache-pine)

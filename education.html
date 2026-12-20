@@ -7,48 +7,49 @@
     <title>Kylar Sorensen's Portfolio - Education</title>
     <meta
       name="description"
-      content="This is the education page of a website designed to display Kylar Sorensen's portfolio and highlight his skills and projects he has worked on."
+      content="Kylar Sorensen's education and credentials, including an MS in Data Science from Eastern University and Applied Technology degrees from BYU–Idaho."
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header>
       <div class="site-name-div">
         <a href="./index.html" class="site-name">Kylar Sorensen's Portfolio</a>
       </div>
-      <button id="hamBtn" type="button">
-        <span>&#9776;</span>
-        <span>X</span>
+      <button
+        id="hamBtn"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span aria-hidden="true">&#9776;</span>
+        <span aria-hidden="true">X</span>
       </button>
-      <nav>
+      <nav aria-label="Main navigation">
         <ul id="primaryNav">
           <li><a id="homepage" href="index.html">Home</a></li>
           <li><a id="projects" href="projects.html">Projects</a></li>
-          <li>
-            <a id="work-experience" href="work-experience.html"
-              >Work Experience</a
-            >
-          </li>
-          <li>
-            <a class="selected" id="education" href="education.html"
-              >Education</a
-            >
-          </li>
+          <li><a id="work-experience" href="work-experience.html">Work Experience</a></li>
+          <li><a class="selected" aria-current="page" id="education" href="education.html">Education</a></li>
           <li><a id="resume" href="resume.html">Resume</a></li>
+          <li><a id="about" href="about.html">About</a></li>
         </ul>
       </nav>
     </header>
-    <main>
+    <main id="main-content">
       <h1>My Educational Background</h1>
-      <h2>My Schooling</h2>
-      <table class="education-table">
+      <h2 id="schooling-heading">My Schooling</h2>
+      <div class="table-scroll" role="region" aria-labelledby="schooling-heading" tabindex="0">
+        <table class="education-table">
         <tr>
-          <th>Name/ Address of School</th>
-          <th>From (MO/YR)</th>
-          <th>To (MO/YR)</th>
-          <th>Grad.</th>
-          <th>Degree/ Courses Pursued</th>
-          <th>Other</th>
+          <th scope="col">Name/ Address of School</th>
+          <th scope="col">From (MO/YR)</th>
+          <th scope="col">To (MO/YR)</th>
+          <th scope="col">Grad.</th>
+          <th scope="col">Degree/ Courses Pursued</th>
+          <th scope="col">Other</th>
         </tr>
         <tr>
           <td>Eastern University<br />St. Davids, PA (Online)</td>
@@ -68,7 +69,7 @@
             - 4.0 GPA<br />- Summa Cum Laude<br /><a
               href="https://www.michaelsutter.com/ediploma?fn=diplomastatuscheck&key=02000000afaeb58f39258817aac20a68bb0fdaff2dea8c01c11e44eb01eaac0516e4ca19f24b914259f77f7ae49416e53791f8b7ac1235e9d6f0734f77a7988c38f4323c"
               target="_blank"
-              >One-Click Degree Verification</a
+               rel="noopener noreferrer">One-Click Degree Verification</a
             >
           </td>
         </tr>
@@ -82,7 +83,7 @@
             - 4.0 GPA<br /><a
               href="https://www.michaelsutter.com/ediploma?fn=diplomastatuscheck&key=0200000029b3c5e1c290626ec4590a05b257290ce3470c244b6f784b18152304cfa2e11029bb69d59baa594fddececee150cc20a58a57a28a322c0c0186b881b2ce1a7b1"
               target="_blank"
-              >One-Click Degree Verification</a
+               rel="noopener noreferrer">One-Click Degree Verification</a
             >
           </td>
         </tr>
@@ -103,19 +104,21 @@
           <td>Graduated as Salutatorian<br />- 3.9 GPA</td>
         </tr>
       </table>
+      </div>
       <br /><br />
-      <h2>My Certifications</h2>
-      <table>
+      <h2 id="certifications-heading">My Certifications</h2>
+      <div class="table-scroll" role="region" aria-labelledby="certifications-heading" tabindex="0">
+        <table>
         <tr>
-          <th>Certification title</th>
-          <th>Issuing organization</th>
-          <th>Date issued</th>
-          <th>Expiration Date</th>
-          <th>Link</th>
+          <th scope="col">Certification title</th>
+          <th scope="col">Issuing organization</th>
+          <th scope="col">Date issued</th>
+          <th scope="col">Expiration Date</th>
+          <th scope="col">Link</th>
         </tr>
-        
+
         <tr>
-          <td>Web & Computer Programming</td>
+          <td>Web &amp; Computer Programming</td>
           <td>Brigham Young University - Idaho</td>
           <td>07/19/2023</td>
           <td>Never</td>
@@ -123,7 +126,7 @@
             <a
               href="https://www.michaelsutter.com/ediploma?fn=diplomastatuscheck&key=020000002ab29dcdda761cb467d86182ebdeb23eda4c521e51b0aef4c3b74fa586d45917bac33411f2549d9784a17b2e9bc3fe21328ed45b85b666dd352daa450b87bf1b"
               target="_blank"
-              >One-Click Certificate Verification</a
+               rel="noopener noreferrer">One-Click Certificate Verification</a
             >
           </td>
         </tr>
@@ -136,7 +139,7 @@
             <a
               href="https://www.michaelsutter.com/ediploma?fn=diplomastatuscheck&key=02000000697c7cbaf1efbd641ff6fd08f7dfa80999294c724d4129e81e4d315cf153451a3a2e78aebccd935a33a73d1cb427e993126d92d0188af86d2b9bb1913c1576c8"
               target="_blank"
-              >One-Click Certificate Verification</a
+               rel="noopener noreferrer">One-Click Certificate Verification</a
             >
           </td>
         </tr>
@@ -149,7 +152,7 @@
             <a
               href="https://www.michaelsutter.com/ediploma?fn=diplomastatuscheck&key=020000002d168fcf51f3241f10c2c7e7fa7f2fc0791e15d9a61e4bd76fa41aebf7356943f8b2b7176bb35cfdf6ce32f87f9120491f2ad63722ca9f68e37ca96cda28b9aa"
               target="_blank"
-              >One-Click Certificate Verification</a
+               rel="noopener noreferrer">One-Click Certificate Verification</a
             >
           </td>
         </tr>
@@ -162,15 +165,16 @@
             <a
               href="https://www.credly.com/badges/8dc2c247-e08b-4c50-833b-e94ed122b680/"
               target="_blank"
-              >Credly by Pearson</a
+               rel="noopener noreferrer">Credly by Pearson</a
             >
           </td>
         </tr>
       </table>
+      </div>
     </main>
     <footer>
       <div>
-        &copy; 2025 by Kylar Sorensen -
+        &copy; 2025–2026 by Kylar Sorensen -
         <a href="about.html#contact-info">Contact Info</a>
       </div>
     </footer>
